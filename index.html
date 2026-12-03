@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NOVAT | Contacto</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: #eeeeee;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    padding: 35px 18px;
+}
+
+.container {
+    max-width: 440px;
+    margin: auto;
+}
+
+/* LOGO PRINCIPAL */
+
+.header {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.logo {
+    width: 240px;
+    max-width: 85%;
+    object-fit: contain;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+}
+
+/* TARJETAS DE CONTACTO */
+
+.contact {
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 13px;
+    padding: 15px;
+    margin-bottom: 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* IMAGEN GRANDE A LA IZQUIERDA */
+
+.social-logo {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* INFORMACIÓN A LA DERECHA */
+
+.info {
+    flex: 1;
+    min-width: 0;
+}
+
+.info h2 {
+    color: #999;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.info p {
+    color: #eee;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* BOTONES */
+
+.copy-btn {
+    width: 100%;
+    padding: 11px 7px;
+    border: none;
+    border-radius: 6px;
+    background: #505050;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.copy-btn:hover {
+    background: #707070;
+}
+
+.copy-btn:active {
+    transform: scale(0.97);
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-bottom: 20px;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.footer-logo {
+    width: 75px;
+    height: auto;
+    margin-top: 12px;
+    opacity: 0.8;
+}
+
+/* PANTALLAS PEQUEÑAS */
+
+@media (max-width: 360px) {
+    .contact {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .social-logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    .info p {
+        font-size: 13px;
+    }
+
+    .copy-btn {
+        font-size: 9px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LOGO NOVAT -->
+
+    <header class="header">
+
+        <img src="NOVAT.png"
+        alt="NOVAT"
+        class="logo">
+
+        <p class="subtitle">
+            TU FUTURO ESTÁ EN TU MENTE.
+        </p>
+
+    </header>
+
+
+    <!-- WHATSAPP -->
+
+    <section class="contact">
+
+        <img src="whatsapp-gris.png"
+        alt="WhatsApp"
+        class="social-logo">
+
+        <div class="info">
+
+            <h2>WHATSAPP</h2>
+
+            <p>+56 9 8146 2573</p>
+
+            <button class="copy-btn"
+            onclick="copiar('+56 9 8146 2573', this)">
+                COPIAR NÚMERO
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- INSTAGRAM -->
+
+    <section class="contact">
+
+        <img src="instagram-gris.png"
+        alt="Instagram"
+        class="social-logo">
+
+        <div class="info">
+
+            <h2>INSTAGRAM</h2>
+
+            <p>@novat.oficial</p>
+
+            <button class="copy-btn"
+            onclick="copiar('@novat.oficial', this)">
+                COPIAR USUARIO DE INSTAGRAM
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- TIKTOK -->
+
+    <section class="contact">
+
+        <img src="tiktok-gris.png"
+        alt="TikTok"
+        class="social-logo">
+
+        <div class="info">
+
+            <h2>TIKTOK</h2>
+
+            <p>@novat.oficial</p>
+
+            <button class="copy-btn"
+            onclick="copiar('@novat.oficial', this)">
+                COPIAR USUARIO DE TIKTOK
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FACEBOOK -->
+
+    <section class="contact">
+
+        <img src="facebook-gris.png"
+        alt="Facebook"
+        class="social-logo">
+
+        <div class="info">
+
+            <h2>FACEBOOK</h2>
+
+            <p>@NOVAT</p>
+
+            <button class="copy-btn"
+            onclick="copiar('@NOVAT', this)">
+                COPIAR FACEBOOK
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>CREADO POR</p>
+
+        <img src="NOVAT.png"
+        alt="NOVAT"
+        class="footer-logo">
+
+    </footer>
+
+</div>
+
+
+<!-- FUNCION DE COPIADO -->
+
+<script>
+
+async function copiar(texto, boton) {
+
+    const original = boton.innerText;
+
+    try {
+
+        await navigator.clipboard.writeText(texto);
+
+        boton.innerText = "¡COPIADO!";
+
+        setTimeout(() => {
+            boton.innerText = original;
+        }, 1800);
+
+    } catch (error) {
+
+        boton.innerText = "ERROR AL COPIAR";
+
+        setTimeout(() => {
+            boton.innerText = original;
+        }, 1800);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
