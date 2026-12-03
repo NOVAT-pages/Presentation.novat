@@ -8,6 +8,7 @@
 <title>NOVAT | Contacto</title>
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -15,8 +16,8 @@
 }
 
 body {
-    background: #080808;
-    color: #eeeeee;
+    background: #030303;
+    color: #E5E5E5;
     font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
     padding: 35px 18px;
@@ -41,17 +42,17 @@ body {
 }
 
 .subtitle {
-    color: #777;
+    color: #AEB0B2;
     font-size: 11px;
     letter-spacing: 3px;
     margin-top: 12px;
 }
 
-/* TARJETAS DE CONTACTO */
+/* TARJETAS */
 
 .contact {
-    background: #151515;
-    border: 1px solid #292929;
+    background: #090909;
+    border: 1px solid #393A3C;
     border-radius: 13px;
     padding: 15px;
     margin-bottom: 16px;
@@ -59,9 +60,11 @@ body {
     display: flex;
     align-items: center;
     gap: 15px;
+
+    box-shadow: 0 3px 15px rgba(0,0,0,0.5);
 }
 
-/* IMAGEN GRANDE A LA IZQUIERDA */
+/* LOGOS */
 
 .social-logo {
     width: 95px;
@@ -70,7 +73,7 @@ body {
     flex-shrink: 0;
 }
 
-/* INFORMACIÓN A LA DERECHA */
+/* INFORMACIÓN */
 
 .info {
     flex: 1;
@@ -78,41 +81,52 @@ body {
 }
 
 .info h2 {
-    color: #999;
+    color: #BFC1C3;
     font-size: 12px;
     letter-spacing: 2px;
     margin-bottom: 10px;
 }
 
 .info p {
-    color: #eee;
+    color: #F0F0F0;
     font-size: 15px;
     font-weight: 500;
     margin-bottom: 13px;
     overflow-wrap: anywhere;
 }
 
-/* BOTONES */
+/* BOTONES PLATEADOS */
 
 .copy-btn {
     width: 100%;
     padding: 11px 7px;
-    border: none;
+    border: 1px solid #C2C4C6;
     border-radius: 6px;
-    background: #505050;
-    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #D0D1D2,
+        #929597,
+        #BFC1C3
+    );
+
+    color: #080808;
     font-size: 10px;
     font-weight: bold;
+    letter-spacing: 0.7px;
     cursor: pointer;
-    transition: 0.2s;
+
+    transition: 0.25s;
 }
 
 .copy-btn:hover {
-    background: #707070;
+    background: #E0E1E2;
+    border-color: #FFFFFF;
 }
 
 .copy-btn:active {
     transform: scale(0.97);
+    background: #85888A;
 }
 
 /* PIE DE PÁGINA */
@@ -121,7 +135,7 @@ footer {
     text-align: center;
     margin-top: 40px;
     padding-bottom: 20px;
-    color: #777;
+    color: #AEB0B2;
     font-size: 11px;
     letter-spacing: 2px;
 }
@@ -130,7 +144,7 @@ footer {
     width: 75px;
     height: auto;
     margin-top: 12px;
-    opacity: 0.8;
+    opacity: 0.9;
 }
 
 /* PANTALLAS PEQUEÑAS */
@@ -154,6 +168,7 @@ footer {
         font-size: 9px;
     }
 }
+
 
 </style>
 </head>
