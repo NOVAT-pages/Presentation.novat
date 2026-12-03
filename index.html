@@ -2,463 +2,365 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
 
-<meta name="theme-color" content="#000000">
-<meta name="description" content="Contacta con NOVAT. Encuentra nuestras redes sociales y medios de contacto.">
+  <title>NOVAT | Contacto</title>
 
-<title>NOVAT | Tarjeta Digital</title>
+  <!-- Tipografía minimalista -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-<style>
-
-/* CONFIGURACIÓN GENERAL */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background: #000000;
-    color: #EEEEEE;
-    font-family: Arial, Helvetica, sans-serif;
-    min-height: 100vh;
-    padding: 35px 18px;
-}
-
-.container {
-    max-width: 440px;
-    margin: auto;
-}
-
-/* DETALLE SUPERIOR */
-
-.top-line {
-    width: 65px;
-    height: 2px;
-    margin: 0 auto 35px;
-
-    background: linear-gradient(
-        90deg,
-        #555555,
-        #E0E0E0,
-        #555555
-    );
-}
-
-/* ENCABEZADO */
-
-.header {
-    text-align: center;
-    margin-bottom: 38px;
-}
-
-.logo {
-    width: 250px;
-    max-width: 85%;
-    height: auto;
-    object-fit: contain;
-    display: block;
-    margin: auto;
-}
-
-.subtitle {
-    color: #BFC0C2;
-    font-size: 10px;
-    letter-spacing: 3px;
-    margin-top: 15px;
-}
-
-/* SEPARADOR */
-
-.section-line {
-    width: 100%;
-    height: 1px;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #777777,
-        transparent
-    );
-    margin-bottom: 25px;
-}
-
-/* TARJETAS DE CONTACTO */
-
-.contact {
-    background: #000000;
-    border: 1px solid #555555;
-    border-radius: 12px;
-
-    padding: 17px;
-    margin-bottom: 17px;
-
-    display: flex;
-    align-items: center;
-    gap: 16px;
-
-    position: relative;
-    overflow: hidden;
-
-    box-shadow: 0 5px 18px rgba(120,120,120,0.07);
-}
-
-/* DETALLE METÁLICO LATERAL */
-
-.contact::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 15%;
-    height: 70%;
-    width: 2px;
-
-    background: linear-gradient(
-        180deg,
-        transparent,
-        #C4C6C8,
-        transparent
-    );
-}
-
-/* IMÁGENES DE REDES */
-
-.social-logo {
-    width: 95px;
-    height: 95px;
-
-    object-fit: contain;
-    flex-shrink: 0;
-}
-
-/* INFORMACIÓN */
-
-.info {
-    flex: 1;
-    min-width: 0;
-}
-
-.info h2 {
-    color: #C4C6C8;
-    font-size: 12px;
-    letter-spacing: 2px;
-    margin-bottom: 11px;
-}
-
-.info p {
-    color: #EEEEEE;
-    font-size: 15px;
-    font-weight: 500;
-
-    margin-bottom: 14px;
-    overflow-wrap: anywhere;
-}
-
-/* BOTONES PLATEADOS */
-
-.copy-btn {
-    width: 100%;
-    padding: 12px 7px;
-
-    border: 1px solid #E0E0E0;
-    border-radius: 6px;
-
-    background: linear-gradient(
-        135deg,
-        #E0E0E0,
-        #A6A8AA,
-        #D1D2D3,
-        #929496
-    );
-
-    color: #000000;
-
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 0.6px;
-
-    cursor: pointer;
-    transition: 0.25s;
-}
-
-.copy-btn:hover {
-    background: #FFFFFF;
-    box-shadow: 0 0 12px rgba(210,210,210,0.2);
-}
-
-.copy-btn:active {
-    transform: scale(0.96);
-    background: #888888;
-}
-
-/* PIE DE PÁGINA */
-
-footer {
-    text-align: center;
-    margin-top: 45px;
-    padding-bottom: 20px;
-}
-
-.footer-line {
-    width: 75%;
-    height: 1px;
-    margin: 0 auto 25px;
-
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #777777,
-        transparent
-    );
-}
-
-footer p {
-    color: #AEB0B2;
-    font-size: 10px;
-    letter-spacing: 3px;
-}
-
-.footer-logo {
-    width: 85px;
-    height: auto;
-    object-fit: contain;
-    margin-top: 15px;
-    opacity: 0.9;
-}
-
-/* CRÉDITO */
-
-.footer-text {
-    color: #777777;
-    font-size: 9px;
-    letter-spacing: 2px;
-    margin-top: 20px;
-}
-
-/* PANTALLAS PEQUEÑAS */
-
-@media (max-width: 360px) {
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
     body {
-        padding: 25px 12px;
+      background: #000000;
+      color: #e5e5e5;
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 35px 16px;
     }
 
-    .contact {
-        gap: 10px;
-        padding: 12px;
+    .container {
+      width: 100%;
+      max-width: 480px;
     }
 
-    .social-logo {
-        width: 75px;
-        height: 75px;
+    /* LOGO PRINCIPAL */
+
+    .header {
+      text-align: center;
+      margin-bottom: 35px;
     }
 
-    .info p {
-        font-size: 13px;
+    .main-logo {
+      width: 210px;
+      max-width: 75%;
+      height: auto;
+      object-fit: contain;
     }
 
-    .copy-btn {
+    .subtitle {
+      margin-top: 12px;
+      color: #888888;
+      font-size: 11px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .line {
+      height: 1px;
+      background: linear-gradient(
+        to right,
+        transparent,
+        #555555,
+        transparent
+      );
+      margin: 25px 0;
+    }
+
+    /* TARJETA DE CONTACTO */
+
+    .contact-card {
+      background: #000000;
+      border: 1px solid #444444;
+      border-radius: 18px;
+      padding: 22px 17px;
+      box-shadow: 0 0 25px rgba(180, 180, 180, 0.04);
+    }
+
+    .section-title {
+      color: #bdbdbd;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    /* CADA CONTACTO */
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 15px 5px;
+    }
+
+    .contact-icon {
+      width: 75px;
+      height: 75px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .contact-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .contact-name {
+      color: #8f8f8f;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
+
+    .contact-value {
+      color: #f0f0f0;
+      font-size: 14px;
+      font-weight: 400;
+      overflow-wrap: anywhere;
+      margin-bottom: 11px;
+    }
+
+    /* BOTONES METÁLICOS */
+
+    .copy-button {
+      border: 1px solid #d0d0d0;
+      border-radius: 6px;
+      padding: 9px 12px;
+      background: linear-gradient(
+        135deg,
+        #f0f0f0,
+        #a8a8a8,
+        #dedede
+      );
+      color: #111111;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .copy-button:active {
+      transform: scale(0.96);
+      opacity: 0.8;
+    }
+
+    .copy-button:hover {
+      filter: brightness(1.12);
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(
+        to right,
+        transparent,
+        #333333,
+        transparent
+      );
+      margin: 5px 0;
+    }
+
+    /* PIE DE PÁGINA */
+
+    footer {
+      text-align: center;
+      margin-top: 35px;
+      padding-bottom: 15px;
+    }
+
+    .footer-text {
+      color: #777777;
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 4px;
+      margin-bottom: 12px;
+    }
+
+    .footer-logo {
+      width: 105px;
+      height: auto;
+      object-fit: contain;
+      opacity: 0.85;
+    }
+
+    .copyright {
+      color: #555555;
+      font-size: 9px;
+      margin-top: 15px;
+      letter-spacing: 1px;
+    }
+
+    /* AJUSTES PARA MÓVILES */
+
+    @media (max-width: 380px) {
+      .contact-icon {
+        width: 62px;
+        height: 62px;
+      }
+
+      .contact-value {
+        font-size: 12px;
+      }
+
+      .copy-button {
         font-size: 9px;
+        padding: 8px 9px;
+      }
     }
-
-}
-
-</style>
+  </style>
 </head>
 
 <body>
 
-<div class="container">
+  <main class="container">
 
-    <div class="top-line"></div>
-
-    <!-- LOGO PRINCIPAL -->
+    <!-- LOGO NOVAT -->
 
     <header class="header">
-
-        <img
-            src="NOVAT.png"
-            alt="NOVAT"
-            class="logo"
-        >
-
-        <p class="subtitle">
-            TU FUTURO ESTÁ EN TU MENTE.
-        </p>
-
+      <img src="NOVAT.png" alt="NOVAT" class="main-logo">
+      <p class="subtitle">Tu futuro está en tu mente </p>
     </header>
 
-    <div class="section-line"></div>
+    <div class="line"></div>
 
+    <section class="contact-card">
 
-    <!-- WHATSAPP -->
+      <h2 class="section-title">Información de contacto</h2>
 
-    <section class="contact">
+      <!-- WHATSAPP -->
 
-        <img
-            src="WhatsApp.png"
-            alt="WhatsApp"
-            class="social-logo"
-        >
+      <div class="contact-item">
+        <img src="WhatsApp.png" alt="WhatsApp" class="contact-icon">
 
-        <div class="info">
+        <div class="contact-info">
+          <p class="contact-name">WhatsApp</p>
+          <p class="contact-value">+56 9 8146 2573</p>
 
-            <h2>WHATSAPP</h2>
-
-            <p>+56 9 8146 2573</p>
-
-            <button
-                class="copy-btn"
-                onclick="copiar('+56 9 8146 2573', this)"
-            >
-                COPIAR NÚMERO
-            </button>
-
+          <button class="copy-button"
+            onclick="copiarTexto('+56 9 8146 2573', this)">
+            Copiar número
+          </button>
         </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- GMAIL -->
+
+      <div class="contact-item">
+        <img src="Gmail.png" alt="Gmail" class="contact-icon">
+
+        <div class="contact-info">
+          <p class="contact-name">Correo electrónico</p>
+          <p class="contact-value">novatfuturo@gmail.com</p>
+
+          <button class="copy-button"
+            onclick="copiarTexto('novatfuturo@gmail.com', this)">
+            Copiar correo
+          </button>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- INSTAGRAM -->
+
+      <div class="contact-item">
+        <img src="instagram.png" alt="Instagram" class="contact-icon">
+
+        <div class="contact-info">
+          <p class="contact-name">Instagram</p>
+          <p class="contact-value">@novat.oficial</p>
+
+          <button class="copy-button"
+            onclick="copiarTexto('novat.oficial', this)">
+            Copiar usuario
+          </button>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- TIKTOK -->
+
+      <div class="contact-item">
+        <img src="TikTok.png" alt="TikTok" class="contact-icon">
+
+        <div class="contact-info">
+          <p class="contact-name">TikTok</p>
+          <p class="contact-value">@novat.oficial</p>
+
+          <button class="copy-button"
+            onclick="copiarTexto('novat.oficial', this)">
+            Copiar usuario
+          </button>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- FACEBOOK -->
+
+      <div class="contact-item">
+        <img src="Facebook.png" alt="Facebook" class="contact-icon">
+
+        <div class="contact-info">
+          <p class="contact-name">Facebook</p>
+          <p class="contact-value">@NOVAT</p>
+
+          <button class="copy-button"
+            onclick="copiarTexto('NOVAT', this)">
+            Copiar usuario
+          </button>
+        </div>
+      </div>
 
     </section>
-
-
-    <!-- INSTAGRAM -->
-
-    <section class="contact">
-
-        <img
-            src="Instagram.png"
-            alt="Instagram"
-            class="social-logo"
-        >
-
-        <div class="info">
-
-            <h2>INSTAGRAM</h2>
-
-            <p>@novat.oficial</p>
-
-            <button
-                class="copy-btn"
-                onclick="copiar('@novat.oficial', this)"
-            >
-                COPIAR USUARIO DE INSTAGRAM
-            </button>
-
-        </div>
-
-    </section>
-
-
-    <!-- TIKTOK -->
-
-    <section class="contact">
-
-        <img
-            src="TikTok.png"
-            alt="TikTok"
-            class="social-logo"
-        >
-
-        <div class="info">
-
-            <h2>TIKTOK</h2>
-
-            <p>@novat.oficial</p>
-
-            <button
-                class="copy-btn"
-                onclick="copiar('@novat.oficial', this)"
-            >
-                COPIAR USUARIO DE TIKTOK
-            </button>
-
-        </div>
-
-    </section>
-
-
-    <!-- FACEBOOK -->
-
-    <section class="contact">
-
-        <img
-            src="Facebook.png"
-            alt="Facebook"
-            class="social-logo"
-        >
-
-        <div class="info">
-
-            <h2>FACEBOOK</h2>
-
-            <p>@NOVAT</p>
-
-            <button
-                class="copy-btn"
-                onclick="copiar('@NOVAT', this)"
-            >
-                COPIAR FACEBOOK
-            </button>
-
-        </div>
-
-    </section>
-
 
     <!-- PIE DE PÁGINA -->
 
     <footer>
+      <p class="footer-text">CREADO POR</p>
 
-        <div class="footer-line"></div>
+      <img src="NOVAT.png" alt="NOVAT" class="footer-logo">
 
-        <p>CREADO POR</p>
-
-        <img
-            src="NOVAT.png"
-            alt="NOVAT"
-            class="footer-logo"
-        >
-
-        <div class="footer-text">
-            NOVAT © 2026
-        </div>
-
+      <p class="copyright">NOVAT © 2026 · TODOS LOS DERECHOS RESERVADOS</p>
     </footer>
 
-</div>
+  </main>
 
+  <!-- FUNCIÓN PARA COPIAR -->
 
-<!-- SISTEMA DE COPIADO -->
+  <script>
+    async function copiarTexto(texto, boton) {
+      const textoOriginal = boton.innerText;
 
-<script>
-
-async function copiar(texto, boton) {
-
-    const original = boton.innerText;
-
-    try {
-
+      try {
         await navigator.clipboard.writeText(texto);
 
-        boton.innerText = "¡COPIADO CORRECTAMENTE!";
+        boton.innerText = "¡Copiado!";
 
         setTimeout(() => {
-            boton.innerText = original;
+          boton.innerText = textoOriginal;
         }, 1800);
 
-    } catch (error) {
-
-        boton.innerText = "ERROR AL COPIAR";
+      } catch (error) {
+        boton.innerText = "No se pudo copiar";
 
         setTimeout(() => {
-            boton.innerText = original;
+          boton.innerText = textoOriginal;
         }, 1800);
-
+      }
     }
-
-}
-
-</script>
+  </script>
 
 </body>
 </html>
