@@ -5,9 +5,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>NOVAT | Contacto</title>
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Contacta con NOVAT. Encuentra nuestras redes sociales y medios de contacto.">
+
+<title>NOVAT | Tarjeta Digital</title>
 
 <style>
+
+/* CONFIGURACIÓN GENERAL */
 
 * {
     margin: 0;
@@ -16,8 +21,8 @@
 }
 
 body {
-    background: #030303;
-    color: #E5E5E5;
+    background: #000000;
+    color: #EEEEEE;
     font-family: Arial, Helvetica, sans-serif;
     min-height: 100vh;
     padding: 35px 18px;
@@ -28,7 +33,22 @@ body {
     margin: auto;
 }
 
-/* LOGO PRINCIPAL */
+/* DETALLE SUPERIOR */
+
+.top-line {
+    width: 65px;
+    height: 2px;
+    margin: 0 auto 35px;
+
+    background: linear-gradient(
+        90deg,
+        #555555,
+        #E0E0E0,
+        #555555
+    );
+}
+
+/* ENCABEZADO */
 
 .header {
     text-align: center;
@@ -36,39 +56,79 @@ body {
 }
 
 .logo {
-    width: 240px;
+    width: 250px;
     max-width: 85%;
+    height: auto;
     object-fit: contain;
+    display: block;
+    margin: auto;
 }
 
 .subtitle {
-    color: #AEB0B2;
-    font-size: 11px;
+    color: #BFC0C2;
+    font-size: 10px;
     letter-spacing: 3px;
-    margin-top: 12px;
+    margin-top: 15px;
 }
 
-/* TARJETAS */
+/* SEPARADOR */
+
+.section-line {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #777777,
+        transparent
+    );
+    margin-bottom: 25px;
+}
+
+/* TARJETAS DE CONTACTO */
 
 .contact {
-    background: #090909;
-    border: 1px solid #393A3C;
-    border-radius: 13px;
-    padding: 15px;
-    margin-bottom: 16px;
+    background: #000000;
+    border: 1px solid #555555;
+    border-radius: 12px;
+
+    padding: 17px;
+    margin-bottom: 17px;
 
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 16px;
 
-    box-shadow: 0 3px 15px rgba(0,0,0,0.5);
+    position: relative;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(120,120,120,0.07);
 }
 
-/* LOGOS */
+/* DETALLE METÁLICO LATERAL */
+
+.contact::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 15%;
+    height: 70%;
+    width: 2px;
+
+    background: linear-gradient(
+        180deg,
+        transparent,
+        #C4C6C8,
+        transparent
+    );
+}
+
+/* IMÁGENES DE REDES */
 
 .social-logo {
     width: 95px;
     height: 95px;
+
     object-fit: contain;
     flex-shrink: 0;
 }
@@ -81,17 +141,18 @@ body {
 }
 
 .info h2 {
-    color: #BFC1C3;
+    color: #C4C6C8;
     font-size: 12px;
     letter-spacing: 2px;
-    margin-bottom: 10px;
+    margin-bottom: 11px;
 }
 
 .info p {
-    color: #F0F0F0;
+    color: #EEEEEE;
     font-size: 15px;
     font-weight: 500;
-    margin-bottom: 13px;
+
+    margin-bottom: 14px;
     overflow-wrap: anywhere;
 }
 
@@ -99,57 +160,91 @@ body {
 
 .copy-btn {
     width: 100%;
-    padding: 11px 7px;
-    border: 1px solid #C2C4C6;
+    padding: 12px 7px;
+
+    border: 1px solid #E0E0E0;
     border-radius: 6px;
 
     background: linear-gradient(
         135deg,
-        #D0D1D2,
-        #929597,
-        #BFC1C3
+        #E0E0E0,
+        #A6A8AA,
+        #D1D2D3,
+        #929496
     );
 
-    color: #080808;
+    color: #000000;
+
     font-size: 10px;
     font-weight: bold;
-    letter-spacing: 0.7px;
-    cursor: pointer;
+    letter-spacing: 0.6px;
 
+    cursor: pointer;
     transition: 0.25s;
 }
 
 .copy-btn:hover {
-    background: #E0E1E2;
-    border-color: #FFFFFF;
+    background: #FFFFFF;
+    box-shadow: 0 0 12px rgba(210,210,210,0.2);
 }
 
 .copy-btn:active {
-    transform: scale(0.97);
-    background: #85888A;
+    transform: scale(0.96);
+    background: #888888;
 }
 
 /* PIE DE PÁGINA */
 
 footer {
     text-align: center;
-    margin-top: 40px;
+    margin-top: 45px;
     padding-bottom: 20px;
+}
+
+.footer-line {
+    width: 75%;
+    height: 1px;
+    margin: 0 auto 25px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #777777,
+        transparent
+    );
+}
+
+footer p {
     color: #AEB0B2;
-    font-size: 11px;
-    letter-spacing: 2px;
+    font-size: 10px;
+    letter-spacing: 3px;
 }
 
 .footer-logo {
-    width: 75px;
+    width: 85px;
     height: auto;
-    margin-top: 12px;
+    object-fit: contain;
+    margin-top: 15px;
     opacity: 0.9;
+}
+
+/* CRÉDITO */
+
+.footer-text {
+    color: #777777;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 20px;
 }
 
 /* PANTALLAS PEQUEÑAS */
 
 @media (max-width: 360px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
     .contact {
         gap: 10px;
         padding: 12px;
@@ -167,8 +262,8 @@ footer {
     .copy-btn {
         font-size: 9px;
     }
-}
 
+}
 
 </style>
 </head>
@@ -177,13 +272,17 @@ footer {
 
 <div class="container">
 
-    <!-- LOGO NOVAT -->
+    <div class="top-line"></div>
+
+    <!-- LOGO PRINCIPAL -->
 
     <header class="header">
 
-        <img src="NOVAT.png"
-        alt="NOVAT"
-        class="logo">
+        <img
+            src="NOVAT.png"
+            alt="NOVAT"
+            class="logo"
+        >
 
         <p class="subtitle">
             TU FUTURO ESTÁ EN TU MENTE.
@@ -191,14 +290,18 @@ footer {
 
     </header>
 
+    <div class="section-line"></div>
+
 
     <!-- WHATSAPP -->
 
     <section class="contact">
 
-        <img src="whatsapp-gris.png"
-        alt="WhatsApp"
-        class="social-logo">
+        <img
+            src="WhatsApp.png"
+            alt="WhatsApp"
+            class="social-logo"
+        >
 
         <div class="info">
 
@@ -206,8 +309,10 @@ footer {
 
             <p>+56 9 8146 2573</p>
 
-            <button class="copy-btn"
-            onclick="copiar('+56 9 8146 2573', this)">
+            <button
+                class="copy-btn"
+                onclick="copiar('+56 9 8146 2573', this)"
+            >
                 COPIAR NÚMERO
             </button>
 
@@ -220,9 +325,11 @@ footer {
 
     <section class="contact">
 
-        <img src="instagram-gris.png"
-        alt="Instagram"
-        class="social-logo">
+        <img
+            src="instagram.png"
+            alt="Instagram"
+            class="social-logo"
+        >
 
         <div class="info">
 
@@ -230,8 +337,10 @@ footer {
 
             <p>@novat.oficial</p>
 
-            <button class="copy-btn"
-            onclick="copiar('@novat.oficial', this)">
+            <button
+                class="copy-btn"
+                onclick="copiar('@novat.oficial', this)"
+            >
                 COPIAR USUARIO DE INSTAGRAM
             </button>
 
@@ -244,9 +353,11 @@ footer {
 
     <section class="contact">
 
-        <img src="tiktok-gris.png"
-        alt="TikTok"
-        class="social-logo">
+        <img
+            src="TikTok.png"
+            alt="TikTok"
+            class="social-logo"
+        >
 
         <div class="info">
 
@@ -254,8 +365,10 @@ footer {
 
             <p>@novat.oficial</p>
 
-            <button class="copy-btn"
-            onclick="copiar('@novat.oficial', this)">
+            <button
+                class="copy-btn"
+                onclick="copiar('@novat.oficial', this)"
+            >
                 COPIAR USUARIO DE TIKTOK
             </button>
 
@@ -268,9 +381,11 @@ footer {
 
     <section class="contact">
 
-        <img src="facebook-gris.png"
-        alt="Facebook"
-        class="social-logo">
+        <img
+            src="Facebook.png"
+            alt="Facebook"
+            class="social-logo"
+        >
 
         <div class="info">
 
@@ -278,8 +393,10 @@ footer {
 
             <p>@NOVAT</p>
 
-            <button class="copy-btn"
-            onclick="copiar('@NOVAT', this)">
+            <button
+                class="copy-btn"
+                onclick="copiar('@NOVAT', this)"
+            >
                 COPIAR FACEBOOK
             </button>
 
@@ -288,22 +405,30 @@ footer {
     </section>
 
 
-    <!-- FOOTER -->
+    <!-- PIE DE PÁGINA -->
 
     <footer>
 
+        <div class="footer-line"></div>
+
         <p>CREADO POR</p>
 
-        <img src="NOVAT.png"
-        alt="NOVAT"
-        class="footer-logo">
+        <img
+            src="NOVAT.png"
+            alt="NOVAT"
+            class="footer-logo"
+        >
+
+        <div class="footer-text">
+            NOVAT © 2026
+        </div>
 
     </footer>
 
 </div>
 
 
-<!-- FUNCION DE COPIADO -->
+<!-- SISTEMA DE COPIADO -->
 
 <script>
 
@@ -315,7 +440,7 @@ async function copiar(texto, boton) {
 
         await navigator.clipboard.writeText(texto);
 
-        boton.innerText = "¡COPIADO!";
+        boton.innerText = "¡COPIADO CORRECTAMENTE!";
 
         setTimeout(() => {
             boton.innerText = original;
