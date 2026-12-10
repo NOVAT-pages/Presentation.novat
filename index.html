@@ -130,6 +130,8 @@
     /* BOTONES METÁLICOS */
 
     .copy-button {
+      display: inline-block;
+      text-decoration: none;
       border: 1px solid #d0d0d0;
       border-radius: 6px;
       padding: 9px 12px;
@@ -226,7 +228,7 @@
 
     <header class="header">
       <img src="NOVAT.png" alt="NOVAT" class="main-logo">
-      <p class="subtitle">Tu futuro está en tu mente </p>
+      <p class="subtitle">Tu futuro está en tu mente</p>
     </header>
 
     <div class="line"></div>
@@ -244,10 +246,13 @@
           <p class="contact-name">WhatsApp</p>
           <p class="contact-value">+56 9 8146 2573</p>
 
-          <button class="copy-button"
-            onclick="copiarTexto('+56 9 8146 2573', this)">
-            Copiar número
-          </button>
+          <a
+            class="copy-button"
+            href="https://wa.me/56981462573"
+            target="_blank"
+            rel="noopener noreferrer">
+            Contactar por WhatsApp
+          </a>
         </div>
       </div>
 
@@ -280,10 +285,13 @@
           <p class="contact-name">Instagram</p>
           <p class="contact-value">@novat.oficial</p>
 
-          <button class="copy-button"
-            onclick="copiarTexto('novat.oficial', this)">
-            Copiar usuario
-          </button>
+          <a
+            class="copy-button"
+            href="https://www.instagram.com/novat.oficial?knvt=dXNzZTRsaWRrZGcw"
+            target="_blank"
+            rel="noopener noreferrer">
+            Ir a Instagram
+          </a>
         </div>
       </div>
 
@@ -298,10 +306,13 @@
           <p class="contact-name">TikTok</p>
           <p class="contact-value">@novat.oficial</p>
 
-          <button class="copy-button"
-            onclick="copiarTexto('novat.oficial', this)">
-            Copiar usuario
-          </button>
+          <a
+            class="copy-button"
+            href="https://www.tiktok.com/@novat.oficial?_r=1&_t=ZS-9C6pAaLfdrR"
+            target="_blank"
+            rel="noopener noreferrer">
+            Ir a TikTok
+          </a>
         </div>
       </div>
 
@@ -316,10 +327,13 @@
           <p class="contact-name">Facebook</p>
           <p class="contact-value">@NOVAT</p>
 
-          <button class="copy-button"
-            onclick="copiarTexto('NOVAT', this)">
-            Copiar usuario
-          </button>
+          <a
+            class="copy-button"
+            href="https://www.facebook.com/share/1EY8NuLvSr/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Ir a Facebook
+          </a>
         </div>
       </div>
 
@@ -337,7 +351,7 @@
 
   </main>
 
-  <!-- FUNCIÓN PARA COPIAR -->
+  <!-- FUNCIÓN PARA COPIAR CORREO -->
 
   <script>
     async function copiarTexto(texto, boton) {
